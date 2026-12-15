@@ -1,5 +1,5 @@
 context:
-  version: "0.12.0"
+  version: "0.12.1"
 
 package:
   name: fff-mcp
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/dmtrKovalenko/fff/archive/v${{ version }}.tar.gz
-  sha256: 06a15d64c733d6ee76d9472ab10537b2927eb4aee49b43fbd8dd73a6b89426c4
+  sha256: b5e4cf3be14677fe29c3034e84bd74e004377ec42f9c67ea805d907b2c4067c2
 
 build:
   number: 0
